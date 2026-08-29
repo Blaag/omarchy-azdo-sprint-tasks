@@ -8,6 +8,8 @@ Tasks are sorted with active work first, followed by blocked or paused work,
 other states, and completed work. An optional identity filter limits results to
 one assignee.
 
+![Azure DevOps Sprint Tasks widget](assets/omarchy-azdo-sprint-tasks.png)
+
 ## Requirements
 
 - Omarchy with plugin support
