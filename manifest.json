@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "azdo.sprint-tasks",
+  "name": "Azure DevOps Sprint Tasks",
+  "version": "0.1.0",
+  "author": "Blaag",
+  "license": "MIT",
+  "homepage": "https://github.com/Blaag/omarchy-azdo-sprint-tasks",
+  "description": "Current-sprint Azure DevOps tasks in the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "activation": "on-demand",
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Azure DevOps Tasks",
+    "description": "View and open tasks in the current Azure DevOps sprint.",
+    "category": "Work",
+    "aliases": [
+      "azdo",
+      "sprint-tasks"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "organization": "",
+      "project": "",
+      "team": "",
+      "assignedTo": "",
+      "refreshIntervalSec": 300
+    },
+    "schema": [
+      {
+        "key": "organization",
+        "type": "string",
+        "label": "Organization",
+        "defaultValue": "",
+        "description": "Azure DevOps organization name."
+      },
+      {
+        "key": "project",
+        "type": "string",
+        "label": "Project",
+        "defaultValue": "",
+        "description": "Azure DevOps project name."
+      },
+      {
+        "key": "team",
+        "type": "string",
+        "label": "Team",
+        "defaultValue": "",
+        "description": "Team whose current iteration should be queried."
+      },
+      {
+        "key": "assignedTo",
+        "type": "string",
+        "label": "Assigned to",
+        "defaultValue": "",
+        "description": "Exact Azure DevOps identity (usually a UPN). Leave empty to show all tasks."
+      },
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 60,
+        "max": 3600,
+        "step": 60,
+        "defaultValue": 300
+      }
+    ]
+  }
+}
